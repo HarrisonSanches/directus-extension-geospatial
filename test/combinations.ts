@@ -26,7 +26,7 @@ const directus = {
 const postgis = { client: 'postgres', image: 'postgis/postgis:14-3.2-alpine' } as const;
 
 // The newest PostGIS, on the newest Postgres (V-104), which Renovate follows.
-const postgisNewest = { client: 'postgres', image: 'postgis/postgis:18-3.6-alpine' } as const;
+const postgisNewest = { client: 'postgres', image: 'postgis/postgis:19-3.7-alpine' } as const;
 
 // SQLite runs inside Directus, in the file its image points to, with SpatiaLite loaded by test/spatialite/ (V-121).
 const sqlite = { client: 'sqlite' } as const;
