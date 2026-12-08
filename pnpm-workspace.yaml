@@ -9,7 +9,7 @@ catalog:
   # Checks the types of the published SDK against each way a project resolves it (CommonJS, ESM, bundlers).
   '@arethetypeswrong/cli': 0.18.5
   # The docs site (D-060), on Astro.
-  '@astrojs/starlight': 0.42.6
+  '@astrojs/starlight': 0.43.2
   '@commitlint/cli': 21.2.3
   '@commitlint/config-conventional': 21.2.3
   '@commitlint/lint': 21.2.3
@@ -71,7 +71,7 @@ catalog:
   # Checks the package.json of the published SDK against how Node and the bundlers read it.
   publint: 0.3.25
   # Fails the build of the docs site on a broken link.
-  starlight-links-validator: 0.27.0
+  starlight-links-validator: 0.27.1
   testcontainers: 12.2.0
   # The build of the SDK, as in the packages of Directus (V-59).
   tsdown: 0.23.1
