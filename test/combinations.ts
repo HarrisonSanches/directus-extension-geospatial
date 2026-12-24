@@ -15,8 +15,8 @@ const directus = {
 		adapter: '12',
 	},
 	'12': {
-		version: '12.5.0',
-		image: 'directus/directus:12.5.0@sha256:7de5d6898b955dab1672619aed590035dcade4f8d7396d913e55543e114d1331',
+		version: '12.8.0',
+		image: 'directus/directus:12.8.0@sha256:6bb943bdbcbce928bde9e58c7c66c93e939f2178b4731eba3e6ca2d1aeae5365',
 		adapter: '12',
 	},
 };
